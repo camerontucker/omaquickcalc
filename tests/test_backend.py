@@ -31,6 +31,8 @@ class NaturalLanguageTests(unittest.TestCase):
             "1,500.25 euros to pounds": "1500.25 EUR to GBP",
             "500 quid to eur": "500 GBP to EUR",
             "usd 420 to dkk": "420 USD to DKK",
+            "100000 PYG to USD": "100000 PYG to USD",
+            "100 usd to pyg": "100 USD to PYG",
             "500 to euros": "500 USD to EUR",
             "$500": "500 USD to CAD",
         }
