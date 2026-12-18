@@ -241,7 +241,7 @@ SUSPICIOUS_OUTPUT_TOKENS = ("bit", "Pa", "pg", "B²", "m⁴", "root()", "pow(", 
 CURRENCY_CODES = {
     "AED", "AUD", "BGN", "BRL", "CAD", "CHF", "CNY", "CZK", "DKK", "EUR", "GBP", "HKD",
     "HUF", "IDR", "ILS", "INR", "ISK", "JPY", "KRW", "MXN", "MYR", "NOK",
-    "NZD", "PHP", "PLN", "RON", "SEK", "SGD", "THB", "TRY", "USD", "ZAR",
+    "NZD", "PHP", "PLN", "PYG", "RON", "SEK", "SGD", "THB", "TRY", "USD", "ZAR",
     "BTC", "ETH",
 }
 DOLLAR_CURRENCIES = {"AUD", "CAD", "HKD", "NZD", "SGD", "USD"}
